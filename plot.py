@@ -1,17 +1,17 @@
 import pandas as pd 
 import matplotlib.pyplot as plt 
 
-Qwen_7b_control = pd.read_csv("Qwen_7b_control.csv")
-Qwen_7b_long_in = pd.read_csv("Qwen_7b_long_in.csv")
-Qwen_7b_short_in = pd.read_csv("Qwen_7b_short_in.csv")
-Qwen_7b_control_AWQ = pd.read_csv("Qwen_7b_AWQ_control.csv")
-Qwen_7b_long_in_AWQ = pd.read_csv("Qwen_7b_AWQ_long_in.csv")
-Qwen_7b_short_in_AWQ = pd.read_csv("Qwen_7b_AWQ_short_in.csv")
+Qwen_7b_control = pd.read_csv("results/a5000/Qwen_7b_control.csv")
+Qwen_7b_long_in = pd.read_csv("results/a5000/Qwen_7b_long_in.csv")
+Qwen_7b_short_in = pd.read_csv("results/a5000/Qwen_7b_short_in.csv")
+Qwen_7b_control_AWQ = pd.read_csv("results/a5000/Qwen_7b_AWQ_control.csv")
+Qwen_7b_long_in_AWQ = pd.read_csv("results/a5000/Qwen_7b_AWQ_long_in.csv")
+Qwen_7b_short_in_AWQ = pd.read_csv("results/a5000/Qwen_7b_AWQ_short_in.csv")
 
-Qwen_7b_answers = pd.read_csv("Qwen_Qwen2.5-7B-Instruct_results.csv")
-Qwen_7b_AWQ_answers = pd.read_csv("Qwen_Qwen2.5-7B-Instruct-AWQ_results.csv")
+Qwen_7b_answers = pd.read_csv("results/a5000/Qwen_Qwen2.5-7B-Instruct_results.csv")
+Qwen_7b_AWQ_answers = pd.read_csv("results/a5000/Qwen_Qwen2.5-7B-Instruct-AWQ_results.csv")
 
-a5000_sweep_summary = pd.read_csv("a5000_sweep_summary.csv")
+a5000_sweep_summary = pd.read_csv("results/a5000/a5000_sweep_summary.csv")
 
 
 fp16_summary = a5000_sweep_summary[a5000_sweep_summary['model'] == 'Qwen/Qwen2.5-7B-Instruct']
